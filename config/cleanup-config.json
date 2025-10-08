@@ -1,0 +1,26 @@
+{
+  "cleanup": {
+    "tempFiles": true,
+    "pythonCache": true,
+    "browserCache": true,
+    "windowsUpdates": true,
+    "systemLogs": true,
+    "recycleBin": true
+  },
+  "browsers": {
+    "chrome": true,
+    "firefox": true,
+    "edge": true
+  },
+  "logging": {
+    "enabled": true,
+    "logFile": "logs\\cleanup-{date}.log",
+    "verbose": true
+  },
+  "scheduling": {
+    "enabled": false,
+    "frequency": "weekly",
+    "day": "monday",
+    "time": "09:00"
+  }
+}
